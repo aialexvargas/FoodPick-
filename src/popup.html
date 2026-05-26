@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>FoodPick</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="head">
+      <strong>FoodPick</strong>
+      <a id="openOptions" href="#">Settings</a>
+    </div>
+
+    <div id="keyWarn" class="warn" hidden>
+      No API key set. Add one in <a id="openOptions2" href="#">Settings</a>.
+    </div>
+
+    <div id="noPlace" class="muted" hidden>
+      Open a place on Google Maps to set its menu.
+    </div>
+
+    <div id="placeBox" hidden>
+      <div class="place" id="placeName"></div>
+      <label class="lbl" for="menu">Menu items (one per line)</label>
+      <textarea id="menu" rows="10" placeholder="Margherita Pizza&#10;Spaghetti Carbonara&#10;Tiramisu"></textarea>
+      <div class="btns">
+        <button id="save">Save menu</button>
+        <button id="extract" class="secondary">Auto-extract from page</button>
+      </div>
+      <div id="status" class="status"></div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

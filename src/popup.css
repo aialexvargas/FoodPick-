@@ -1,0 +1,105 @@
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  width: 320px;
+  margin: 0;
+  padding: 12px;
+  color: #1f1f1f;
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.head strong {
+  font-size: 15px;
+}
+
+a {
+  color: #e67c00;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.warn {
+  background: #fff4e5;
+  border: 1px solid #ffd9a0;
+  border-radius: 6px;
+  padding: 8px;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.muted {
+  color: #666;
+  font-size: 13px;
+  padding: 8px 0;
+}
+
+.place {
+  font-weight: 600;
+  font-size: 13px;
+  margin-bottom: 8px;
+  word-break: break-word;
+}
+
+.lbl {
+  display: block;
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 13px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  resize: vertical;
+}
+
+.btns {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+button {
+  flex: 1;
+  background: #ff8a00;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e67c00;
+}
+
+button.secondary {
+  background: #f1f1f1;
+  color: #333;
+}
+
+button.secondary:hover {
+  background: #e2e2e2;
+}
+
+.status {
+  font-size: 12px;
+  color: #2e7d32;
+  margin-top: 8px;
+  min-height: 16px;
+}

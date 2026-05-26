@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "FoodPick — Menu Photo Matcher",
+  "version": "0.1.0",
+  "description": "Overlays the matching menu item name on top of food photos in Google Maps reviews, using Claude vision.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://api.anthropic.com/*",
+    "https://*.googleusercontent.com/*",
+    "https://*.ggpht.com/*"
+  ],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "action": {
+    "default_popup": "src/popup.html",
+    "default_title": "FoodPick"
+  },
+  "options_page": "src/options.html",
+  "content_scripts": [
+    {
+      "matches": ["*://www.google.com/maps/*", "*://maps.google.com/*"],
+      "js": ["src/content.js"],
+      "css": ["src/content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
